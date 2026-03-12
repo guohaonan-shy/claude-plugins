@@ -1,0 +1,18 @@
+{
+  "name": "guohaonan-plugins",
+  "owner": {
+    "name": "guohaonan-shy",
+    "url": "https://github.com/guohaonan-shy"
+  },
+  "plugins": [
+    {
+      "name": "excalidrawer",
+      "description": "Code-first Excalidraw diagram generation with SVG and PNG export. Create flowcharts, architecture diagrams, sequence diagrams, and timelines from JSON data.",
+      "version": "0.5.1",
+      "source": {
+        "source": "github",
+        "repo": "guohaonan-shy/excalidrawer"
+      }
+    }
+  ]
+}
